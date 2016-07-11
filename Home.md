@@ -1,1 +1,1 @@
-Welcome to the motorized-sumobot wiki!
+[Assembly Instructions](https://github.com/norfolkjs/motorized-sumobot/wiki/Assembly-Instructions)
