@@ -17,7 +17,7 @@ These instructions allow you to install the New daVinci program on any Chromeboo
 2. Download the latest crouton installer by [clicking here](https://goo.gl/fd3zc).
 3. Open the `crosh` shell by hitting Ctrl+Alt+T on the keyboard.
 4. In `crosh`, type `shell`
-5. Run `sudo sh -e ~/Downloads/crouton -t core,xiwi,keyboard,x11,cli-extra,extension -u -n xenial` and wait until the prompts are presented and answer them.
+5. Run `sudo sh -e ~/Downloads/crouton -t core,xiwi,keyboard,x11,cli-extra,extension` and wait until the prompts are presented and answer them. You will be asked to set a `sudo` username and password at this time.
 6. When done, run `sudo enter-chroot` to go into ubuntu shell or `sudo startxfce4` to open a GUI Window.
 7. To install the required development libraries, issue the following commands in the terminal:
 ```
