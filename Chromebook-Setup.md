@@ -4,8 +4,7 @@
 
 These instructions allow you to install the New daVinci program on any Chromebook. It does require you to enable [Developer Mode on your Chromebook](http://www.howtogeek.com/210817/how-to-enable-developer-mode-on-your-chromebook/).
 
-**To enable Developer Mode:**
-
+### Enable Developer Mode
 1. With power off, press Esc+Refresh+Power.
 2. At the scary screen, hit Ctrl+D.
 3. At next scary screen, hit enter.
@@ -13,8 +12,7 @@ These instructions allow you to install the New daVinci program on any Chromeboo
 5. When it reboots and for all subsequent reboots, hit Ctrl+D at the warning boot screen.
 6. This will have reinstalled the OS, so you will have lost ANYTHING and EVERYTHING you have done before. When it boots back up, setup as a brand new Chromebook.
 
-**When logged in and in Developer Mode, do the following:**
-
+### Install the Crouton Development Environment
 1. Install the [Crouton Extension](https://goo.gl/OVQOEt)
 2. Download the latest crouton installer by [clicking here](https://goo.gl/fd3zc).
 3. Open the `crosh` shell by hitting Ctrl+Alt+T on the keyboard.
@@ -25,7 +23,6 @@ These instructions allow you to install the New daVinci program on any Chromeboo
 ```
 wget -q http://bit.ly/nodebotsdev; sh ./nodebotsdev
 ```
-
 ## Run the Development Environment (After shutdown or restart)
 1. When the Chromebook reboots and for all subsequent reboots, hit Ctrl+D at the warning boot screen.
 2. Open the `crosh` shell by hitting Ctrl+Alt+T on the keyboard.
@@ -36,8 +33,7 @@ wget -q http://bit.ly/nodebotsdev; sh ./nodebotsdev
 cd motorized-sumobot
 sudo npm start
 ```
-
-## Start the Atom Editor
+### Start the Atom Editor
 ```
 xiwi -T atom -f .
 ```
