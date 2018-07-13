@@ -21,7 +21,7 @@ These instructions allow you to install the New daVinci program on any Chromeboo
 6. When done, run `sudo enter-chroot` to go into ubuntu shell or `sudo startxfce4` to open a GUI Window.
 7. To install the required development libraries, issue the following commands in the terminal:
 ```
-wget -q http://bit.ly/nodebots-script; sh ./install-nodebots-script
+wget -q http://bit.ly/nodebots-script; sh ./nodebots-script
 ```
 ## Run the Development Environment (After shutdown or restart)
 1. When the Chromebook reboots and for all subsequent reboots, hit Ctrl+D at the warning boot screen.
